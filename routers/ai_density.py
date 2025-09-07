@@ -7,7 +7,7 @@ router = APIRouter()
 
 @router.get("/ai/osm_density")
 async def osm_density(
-    collections: List[str] = Query(["hospital", "bank", "pharmacy", "restaurant", "petrol station","cafe"]),
+    collections: List[str] = Query(...),
     south: float = 6.4,
     west: float = 3.2,
     north: float = 6.7,
